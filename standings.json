@@ -1,6 +1,57 @@
 [
   {
     "team": {
+      "id": 27752,
+      "fifaId": "108UIAJ",
+      "name": "Aberystwyth Town FC",
+      "picture": "b0a89dc1-f633-449e-9501-f17af62dae43",
+      "place": "Aberystwyth",
+      "allowDetail": true,
+      "parent": {
+        "id": 10009,
+        "fifaId": "108UIAJ",
+        "name": "Aberystwyth Town FC",
+        "picture": "b0a89dc1-f633-449e-9501-f17af62dae43",
+        "place": "Aberystwyth",
+        "allowDetail": true
+      }
+    },
+    "played": 13,
+    "wins": 10,
+    "draws": 1,
+    "losses": 2,
+    "winsAET": 0,
+    "winsAP": 0,
+    "lossesAP": 0,
+    "goalsFor": 36,
+    "goalsAgainst": 11,
+    "points": 31,
+    "negativePoints": 0,
+    "position": 1,
+    "highlight": false,
+    "m1": {
+      "matchId": 107695991,
+      "result": "W"
+    },
+    "m2": {
+      "matchId": 107695983,
+      "result": "W"
+    },
+    "m3": {
+      "matchId": 107695972,
+      "result": "W"
+    },
+    "m4": {
+      "matchId": 107695964,
+      "result": "W"
+    },
+    "m5": {
+      "matchId": 107695946,
+      "result": "L"
+    }
+  },
+  {
+    "team": {
       "id": 28488,
       "fifaId": "108UZ3B",
       "name": "Pure Swansea FC",
@@ -27,7 +78,7 @@
     "goalsAgainst": 21,
     "points": 30,
     "negativePoints": 0,
-    "position": 1,
+    "position": 2,
     "highlight": false,
     "m1": {
       "matchId": 107695987,
@@ -67,89 +118,38 @@
         "allowDetail": true
       }
     },
-    "played": 14,
+    "played": 15,
     "wins": 9,
     "draws": 3,
-    "losses": 2,
+    "losses": 3,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
     "goalsFor": 37,
-    "goalsAgainst": 23,
+    "goalsAgainst": 24,
     "points": 30,
-    "negativePoints": 0,
-    "position": 2,
-    "highlight": false,
-    "m1": {
-      "matchId": 107695981,
-      "result": "W"
-    },
-    "m2": {
-      "matchId": 107695970,
-      "result": "W"
-    },
-    "m3": {
-      "matchId": 107695962,
-      "result": "W"
-    },
-    "m4": {
-      "matchId": 107695961,
-      "result": "D"
-    },
-    "m5": {
-      "matchId": 107695949,
-      "result": "D"
-    }
-  },
-  {
-    "team": {
-      "id": 27752,
-      "fifaId": "108UIAJ",
-      "name": "Aberystwyth Town FC",
-      "picture": "b0a89dc1-f633-449e-9501-f17af62dae43",
-      "place": "Aberystwyth",
-      "allowDetail": true,
-      "parent": {
-        "id": 10009,
-        "fifaId": "108UIAJ",
-        "name": "Aberystwyth Town FC",
-        "picture": "b0a89dc1-f633-449e-9501-f17af62dae43",
-        "place": "Aberystwyth",
-        "allowDetail": true
-      }
-    },
-    "played": 12,
-    "wins": 9,
-    "draws": 1,
-    "losses": 2,
-    "winsAET": 0,
-    "winsAP": 0,
-    "lossesAP": 0,
-    "goalsFor": 35,
-    "goalsAgainst": 11,
-    "points": 28,
     "negativePoints": 0,
     "position": 3,
     "highlight": false,
     "m1": {
-      "matchId": 107695983,
-      "result": "W"
+      "matchId": 107695991,
+      "result": "L"
     },
     "m2": {
-      "matchId": 107695972,
+      "matchId": 107695981,
       "result": "W"
     },
     "m3": {
-      "matchId": 107695964,
+      "matchId": 107695970,
       "result": "W"
     },
     "m4": {
-      "matchId": 107695946,
-      "result": "L"
+      "matchId": 107695962,
+      "result": "W"
     },
     "m5": {
-      "matchId": 107695942,
-      "result": "W"
+      "matchId": 107695961,
+      "result": "D"
     }
   },
   {
@@ -220,38 +220,38 @@
         "allowDetail": true
       }
     },
-    "played": 14,
-    "wins": 7,
+    "played": 15,
+    "wins": 8,
     "draws": 2,
     "losses": 5,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
-    "goalsFor": 26,
-    "goalsAgainst": 25,
-    "points": 23,
+    "goalsFor": 30,
+    "goalsAgainst": 26,
+    "points": 26,
     "negativePoints": 0,
     "position": 5,
     "highlight": false,
     "m1": {
-      "matchId": 107695984,
+      "matchId": 107695992,
       "result": "W"
     },
     "m2": {
-      "matchId": 107695960,
+      "matchId": 107695984,
       "result": "W"
     },
     "m3": {
+      "matchId": 107695960,
+      "result": "W"
+    },
+    "m4": {
       "matchId": 107695976,
       "result": "D"
     },
-    "m4": {
+    "m5": {
       "matchId": 107695969,
       "result": "W"
-    },
-    "m5": {
-      "matchId": 107695953,
-      "result": "L"
     }
   },
   {
@@ -628,38 +628,38 @@
         "allowDetail": true
       }
     },
-    "played": 13,
+    "played": 14,
     "wins": 4,
     "draws": 3,
-    "losses": 6,
+    "losses": 7,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
-    "goalsFor": 17,
-    "goalsAgainst": 28,
+    "goalsFor": 18,
+    "goalsAgainst": 32,
     "points": 15,
     "negativePoints": 0,
     "position": 13,
     "highlight": false,
     "m1": {
+      "matchId": 107695992,
+      "result": "L"
+    },
+    "m2": {
       "matchId": 107695982,
       "result": "W"
     },
-    "m2": {
+    "m3": {
       "matchId": 107695974,
       "result": "D"
     },
-    "m3": {
+    "m4": {
       "matchId": 107695965,
       "result": "L"
     },
-    "m4": {
+    "m5": {
       "matchId": 107695955,
       "result": "W"
-    },
-    "m5": {
-      "matchId": 107695947,
-      "result": "D"
     }
   },
   {
