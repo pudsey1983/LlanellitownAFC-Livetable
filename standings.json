@@ -169,38 +169,38 @@
         "allowDetail": true
       }
     },
-    "played": 15,
+    "played": 16,
     "wins": 9,
-    "draws": 1,
+    "draws": 2,
     "losses": 5,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
     "goalsFor": 29,
     "goalsAgainst": 25,
-    "points": 28,
+    "points": 29,
     "negativePoints": 0,
     "position": 4,
     "highlight": false,
     "m1": {
+      "matchId": 107695994,
+      "result": "D"
+    },
+    "m2": {
       "matchId": 107695993,
       "result": "W"
     },
-    "m2": {
+    "m3": {
       "matchId": 107695979,
       "result": "W"
     },
-    "m3": {
+    "m4": {
       "matchId": 107695970,
       "result": "L"
     },
-    "m4": {
+    "m5": {
       "matchId": 107695963,
       "result": "W"
-    },
-    "m5": {
-      "matchId": 107695955,
-      "result": "L"
     }
   },
   {
@@ -628,37 +628,37 @@
         "allowDetail": true
       }
     },
-    "played": 15,
+    "played": 16,
     "wins": 4,
-    "draws": 3,
+    "draws": 4,
     "losses": 8,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
     "goalsFor": 26,
     "goalsAgainst": 37,
-    "points": 15,
+    "points": 16,
     "negativePoints": 0,
     "position": 13,
     "highlight": false,
     "m1": {
+      "matchId": 107695994,
+      "result": "D"
+    },
+    "m2": {
       "matchId": 107695987,
       "result": "L"
     },
-    "m2": {
+    "m3": {
       "matchId": 107695981,
       "result": "L"
     },
-    "m3": {
+    "m4": {
       "matchId": 107695972,
       "result": "L"
     },
-    "m4": {
-      "matchId": 107695966,
-      "result": "L"
-    },
     "m5": {
-      "matchId": 107695958,
+      "matchId": 107695966,
       "result": "L"
     }
   },
