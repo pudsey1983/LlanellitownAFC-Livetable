@@ -16,6 +16,7 @@
         "allowDetail": true
       }
     },
+    "position": 1,
     "played": 14,
     "wins": 11,
     "draws": 1,
@@ -27,7 +28,6 @@
     "goalsAgainst": 12,
     "points": 34,
     "negativePoints": 0,
-    "position": 1,
     "highlight": false,
     "m1": {
       "matchId": 107695995,
@@ -67,6 +67,7 @@
         "allowDetail": true
       }
     },
+    "position": 2,
     "played": 15,
     "wins": 10,
     "draws": 3,
@@ -78,7 +79,6 @@
     "goalsAgainst": 22,
     "points": 33,
     "negativePoints": 0,
-    "position": 2,
     "highlight": false,
     "m1": {
       "matchId": 107695999,
@@ -118,6 +118,7 @@
         "allowDetail": true
       }
     },
+    "position": 3,
     "played": 16,
     "wins": 9,
     "draws": 3,
@@ -129,7 +130,6 @@
     "goalsAgainst": 27,
     "points": 30,
     "negativePoints": 0,
-    "position": 3,
     "highlight": false,
     "m1": {
       "matchId": 107695997,
@@ -169,6 +169,7 @@
         "allowDetail": true
       }
     },
+    "position": 4,
     "played": 16,
     "wins": 9,
     "draws": 2,
@@ -180,7 +181,6 @@
     "goalsAgainst": 25,
     "points": 29,
     "negativePoints": 0,
-    "position": 4,
     "highlight": false,
     "m1": {
       "matchId": 107695994,
@@ -220,6 +220,7 @@
         "allowDetail": true
       }
     },
+    "position": 5,
     "played": 16,
     "wins": 8,
     "draws": 2,
@@ -231,7 +232,6 @@
     "goalsAgainst": 28,
     "points": 26,
     "negativePoints": 0,
-    "position": 5,
     "highlight": false,
     "m1": {
       "matchId": 107696001,
@@ -271,6 +271,7 @@
         "allowDetail": true
       }
     },
+    "position": 6,
     "played": 16,
     "wins": 8,
     "draws": 2,
@@ -282,7 +283,6 @@
     "goalsAgainst": 18,
     "points": 26,
     "negativePoints": 0,
-    "position": 6,
     "highlight": false,
     "m1": {
       "matchId": 107695997,
@@ -322,6 +322,7 @@
         "allowDetail": true
       }
     },
+    "position": 7,
     "played": 14,
     "wins": 6,
     "draws": 5,
@@ -333,7 +334,6 @@
     "goalsAgainst": 20,
     "points": 23,
     "negativePoints": 0,
-    "position": 7,
     "highlight": false,
     "m1": {
       "matchId": 107695998,
@@ -373,6 +373,7 @@
         "allowDetail": true
       }
     },
+    "position": 8,
     "played": 16,
     "wins": 5,
     "draws": 6,
@@ -384,7 +385,6 @@
     "goalsAgainst": 30,
     "points": 21,
     "negativePoints": 0,
-    "position": 8,
     "highlight": false,
     "m1": {
       "matchId": 107695996,
@@ -424,6 +424,7 @@
         "allowDetail": true
       }
     },
+    "position": 9,
     "played": 14,
     "wins": 6,
     "draws": 2,
@@ -435,7 +436,6 @@
     "goalsAgainst": 25,
     "points": 20,
     "negativePoints": 0,
-    "position": 9,
     "highlight": false,
     "m1": {
       "matchId": 107695996,
@@ -475,6 +475,7 @@
         "allowDetail": true
       }
     },
+    "position": 10,
     "played": 17,
     "wins": 5,
     "draws": 3,
@@ -486,7 +487,6 @@
     "goalsAgainst": 32,
     "points": 18,
     "negativePoints": 0,
-    "position": 10,
     "highlight": false,
     "m1": {
       "matchId": 107695998,
@@ -526,6 +526,7 @@
         "allowDetail": true
       }
     },
+    "position": 11,
     "played": 16,
     "wins": 5,
     "draws": 2,
@@ -537,7 +538,6 @@
     "goalsAgainst": 28,
     "points": 17,
     "negativePoints": 0,
-    "position": 11,
     "highlight": false,
     "m1": {
       "matchId": 107695999,
@@ -577,6 +577,7 @@
         "allowDetail": true
       }
     },
+    "position": 12,
     "played": 14,
     "wins": 4,
     "draws": 4,
@@ -588,7 +589,6 @@
     "goalsAgainst": 23,
     "points": 16,
     "negativePoints": 0,
-    "position": 12,
     "highlight": false,
     "m1": {
       "matchId": 107696000,
@@ -628,6 +628,7 @@
         "allowDetail": true
       }
     },
+    "position": 13,
     "played": 16,
     "wins": 4,
     "draws": 4,
@@ -639,7 +640,6 @@
     "goalsAgainst": 37,
     "points": 16,
     "negativePoints": 0,
-    "position": 13,
     "highlight": false,
     "m1": {
       "matchId": 107695994,
@@ -679,6 +679,7 @@
         "allowDetail": true
       }
     },
+    "position": 14,
     "played": 15,
     "wins": 4,
     "draws": 3,
@@ -690,7 +691,6 @@
     "goalsAgainst": 35,
     "points": 15,
     "negativePoints": 0,
-    "position": 14,
     "highlight": false,
     "m1": {
       "matchId": 107695995,
@@ -730,6 +730,7 @@
         "allowDetail": true
       }
     },
+    "position": 15,
     "played": 14,
     "wins": 3,
     "draws": 4,
@@ -741,7 +742,6 @@
     "goalsAgainst": 30,
     "points": 13,
     "negativePoints": 0,
-    "position": 15,
     "highlight": false,
     "m1": {
       "matchId": 107696000,
@@ -781,6 +781,7 @@
         "allowDetail": true
       }
     },
+    "position": 16,
     "played": 17,
     "wins": 1,
     "draws": 4,
@@ -792,7 +793,6 @@
     "goalsAgainst": 46,
     "points": 7,
     "negativePoints": 0,
-    "position": 16,
     "highlight": false,
     "m1": {
       "matchId": 107696001,
