@@ -259,14 +259,12 @@
       "id": 46445,
       "fifaId": "108UDNH",
       "name": "Treowen Stars AFC",
-      "picture": "722752c0-8be5-4a92-909c-de295225cc5a",
       "place": "Newbridge",
       "allowDetail": true,
       "parent": {
         "id": 10306,
         "fifaId": "108UDNH",
         "name": "Treowen Stars AFC",
-        "picture": "722752c0-8be5-4a92-909c-de295225cc5a",
         "place": "Newbridge",
         "allowDetail": true
       }
