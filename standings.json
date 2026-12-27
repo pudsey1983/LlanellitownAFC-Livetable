@@ -372,37 +372,37 @@
       }
     },
     "position": 8,
-    "played": 17,
+    "played": 18,
     "wins": 6,
     "draws": 6,
-    "losses": 5,
+    "losses": 6,
     "winsAET": 0,
     "winsAP": 0,
     "lossesAP": 0,
     "goalsFor": 37,
-    "goalsAgainst": 31,
+    "goalsAgainst": 32,
     "points": 24,
     "negativePoints": 0,
     "highlight": false,
     "m1": {
+      "matchId": 107696012,
+      "result": "L"
+    },
+    "m2": {
       "matchId": 107696007,
       "result": "W"
     },
-    "m2": {
+    "m3": {
       "matchId": 107695996,
       "result": "W"
     },
-    "m3": {
+    "m4": {
       "matchId": 107695989,
       "result": "D"
     },
-    "m4": {
+    "m5": {
       "matchId": 107695985,
       "result": "L"
-    },
-    "m5": {
-      "matchId": 107695974,
-      "result": "D"
     }
   },
   {
@@ -560,6 +560,57 @@
   },
   {
     "team": {
+      "id": 28142,
+      "fifaId": "108VJTA",
+      "name": "Caerphilly Athletic FC",
+      "picture": "222174e9-8fec-4e22-b0a5-50544a381803",
+      "place": "Penpedairheol",
+      "allowDetail": true,
+      "parent": {
+        "id": 12180,
+        "fifaId": "108VJTA",
+        "name": "Caerphilly Athletic FC",
+        "picture": "222174e9-8fec-4e22-b0a5-50544a381803",
+        "place": "Penpedairheol",
+        "allowDetail": true
+      }
+    },
+    "position": 12,
+    "played": 18,
+    "wins": 6,
+    "draws": 2,
+    "losses": 10,
+    "winsAET": 0,
+    "winsAP": 0,
+    "lossesAP": 0,
+    "goalsFor": 21,
+    "goalsAgainst": 31,
+    "points": 20,
+    "negativePoints": 0,
+    "highlight": false,
+    "m1": {
+      "matchId": 107696012,
+      "result": "W"
+    },
+    "m2": {
+      "matchId": 107696009,
+      "result": "L"
+    },
+    "m3": {
+      "matchId": 107695999,
+      "result": "L"
+    },
+    "m4": {
+      "matchId": 107695986,
+      "result": "L"
+    },
+    "m5": {
+      "matchId": 107695978,
+      "result": "W"
+    }
+  },
+  {
+    "team": {
       "id": 27690,
       "fifaId": "108UI9E",
       "name": "Afan Lido FC",
@@ -575,7 +626,7 @@
         "allowDetail": true
       }
     },
-    "position": 12,
+    "position": 13,
     "played": 19,
     "wins": 5,
     "draws": 4,
@@ -626,7 +677,7 @@
         "allowDetail": true
       }
     },
-    "position": 13,
+    "position": 14,
     "played": 17,
     "wins": 5,
     "draws": 4,
@@ -658,57 +709,6 @@
     "m5": {
       "matchId": 107695988,
       "result": "D"
-    }
-  },
-  {
-    "team": {
-      "id": 28142,
-      "fifaId": "108VJTA",
-      "name": "Caerphilly Athletic FC",
-      "picture": "222174e9-8fec-4e22-b0a5-50544a381803",
-      "place": "Penpedairheol",
-      "allowDetail": true,
-      "parent": {
-        "id": 12180,
-        "fifaId": "108VJTA",
-        "name": "Caerphilly Athletic FC",
-        "picture": "222174e9-8fec-4e22-b0a5-50544a381803",
-        "place": "Penpedairheol",
-        "allowDetail": true
-      }
-    },
-    "position": 14,
-    "played": 17,
-    "wins": 5,
-    "draws": 2,
-    "losses": 10,
-    "winsAET": 0,
-    "winsAP": 0,
-    "lossesAP": 0,
-    "goalsFor": 20,
-    "goalsAgainst": 31,
-    "points": 17,
-    "negativePoints": 0,
-    "highlight": false,
-    "m1": {
-      "matchId": 107696009,
-      "result": "L"
-    },
-    "m2": {
-      "matchId": 107695999,
-      "result": "L"
-    },
-    "m3": {
-      "matchId": 107695986,
-      "result": "L"
-    },
-    "m4": {
-      "matchId": 107695978,
-      "result": "W"
-    },
-    "m5": {
-      "matchId": 107695973,
-      "result": "L"
     }
   },
   {
